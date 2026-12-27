@@ -9,6 +9,8 @@
 [![Profile Views](https://komarev.com/ghpvc/?username=DEENROBIN&color=6366F1&style=flat-square&label=PROFILE+VIEWS)](https://github.com/DEENROBIN)
 [![Location](https://img.shields.io/badge/Dhaka-Bangladesh-0EA5E9?style=flat-square&logo=googlemaps&logoColor=white)](https://github.com/DEENROBIN)
 [![Education](https://img.shields.io/badge/B.Sc.%20in%20CIS-Daffodil%20International%20University-10B981?style=flat-square)](https://github.com/DEENROBIN)
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-Deen%20Islam%20Robin-0A66C2?style=flat-square&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/deen-islam-robin-02aa83206/)
+[![Email](https://img.shields.io/badge/Email-robindeenislam%40gmail.com-EA4335?style=flat-square&logo=gmail&logoColor=white)](mailto:robindeenislam@gmail.com)
 
 </div>
 
@@ -70,3 +72,11 @@ I am a **Software Engineer** with **4.7+ years of hands-on experience** building
   <img height="165" src="https://github-readme-stats.vercel.app/api?username=DEENROBIN&show_icons=true&theme=tokyonight&hide_border=true&bg_color=0D1117&title_color=6366F1&icon_color=38BDF8" alt="DEENROBIN GitHub Stats" />
   <img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=DEENROBIN&layout=compact&theme=tokyonight&hide_border=true&bg_color=0D1117&title_color=6366F1" alt="Top Languages" />
 </div>
+
+---
+
+### 🤝 Connect & Contact
+
+- 💼 **LinkedIn:** [Deen Islam Robin](https://www.linkedin.com/in/deen-islam-robin-02aa83206/)
+- 📧 **Personal Email:** [robindeenislam@gmail.com](mailto:robindeenislam@gmail.com)
+- 🎓 **Academic Email:** [deen16-367@diu.edu.bd](mailto:deen16-367@diu.edu.bd)
