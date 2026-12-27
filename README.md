@@ -69,8 +69,9 @@ I am a **Software Engineer** with **5+ years of hands-on experience** building, 
 ### 📊 GitHub Analytics
 
 <div align="center">
-  <img height="165" src="https://github-readme-stats.vercel.app/api?username=DEENROBIN&show_icons=true&theme=tokyonight&hide_border=true&bg_color=0D1117&title_color=6366F1&icon_color=38BDF8" alt="DEENROBIN GitHub Stats" />
-  <img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=DEENROBIN&layout=compact&theme=tokyonight&hide_border=true&bg_color=0D1117&title_color=6366F1" alt="Top Languages" />
+  <img src="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=DEENROBIN&theme=tokyonight" alt="DEENROBIN Profile Summary & Contributions" />
+  <br />
+  <img src="https://streak-stats.demolab.com/?user=DEENROBIN&theme=tokyonight&hide_border=true&background=0D1117&ring=6366F1&fire=38BDF8&currStreakLabel=38BDF8" alt="DEENROBIN GitHub Streak" />
 </div>
 
 ---
