@@ -1,7 +1,7 @@
 <div align="center">
 
 <!-- Animated Header -->
-<img src="https://readme-typing-svg.demolab.com?font=Plus+Jakarta+Sans&weight=700&size=28&duration=3200&pause=1000&color=6366F1&center=true&vCenter=true&width=720&lines=Hi%2C+I'm+Deen+Islam+Robin+%F0%9F%91%8B;Software+Engineer+%E2%80%A2+Odoo+ERP+Architect+(v14%E2%80%93v18);FastAPI+%E2%80%A2+OWL+2+%E2%80%A2+Multi-Tenant+SaaS+Systems" alt="Deen Islam Robin" />
+<img src="https://readme-typing-svg.demolab.com?font=Plus+Jakarta+Sans&weight=700&size=28&duration=3200&pause=1000&color=6366F1&center=true&vCenter=true&width=720&lines=Hi%2C+I'm+Deen+Islam+Robin+%F0%9F%91%8B;Software+Engineer+%E2%80%A2+Odoo+ERP+Architect+(v12%E2%80%93v20);FastAPI+%E2%80%A2+OWL+2+%E2%80%A2+Multi-Tenant+SaaS+Systems" alt="Deen Islam Robin" />
 
 **Software Engineer (5+ Years) at Daffodil Software Ltd. (DSL)**  
 *Architecting Enterprise ERP Platforms, High-Performance Python APIs & Reactive Web Experiences*
@@ -22,7 +22,7 @@ I am a **Software Engineer** with **5+ years of hands-on experience** building, 
 
 - 🎓 **B.Sc. in Computing and Information Systems (CIS)** — *Daffodil International University (DIU)*
 - 💼 **Software Engineer** — *Daffodil Software Ltd. (DSL)*, Software Development
-- 🏗️ **Core Focus:** Odoo v14 → v18 Architecture & Migrations, FastAPI Microservices, OWL 2 Reactive UIs, Biometric & Accounting Automation, and Multi-Tenant Security (RBAC / Row-Level `ir.rule`)
+- 🏗️ **Core Focus:** Odoo v12 → v20 Architecture & Migrations, FastAPI Microservices, OWL 2 Reactive UIs, Biometric & Accounting Automation, and Multi-Tenant Security (RBAC / Row-Level `ir.rule`)
 - ⚡ **Engineering Philosophy:** Clean non-invasive extensions, deterministic data integrity, automated QA/test suites, and intuitive user experiences
 
 ---
@@ -31,7 +31,7 @@ I am a **Software Engineer** with **5+ years of hands-on experience** building, 
 
 | Domain | What I Architect & Deliver |
 |---|---|
-| **Enterprise ERP & Odoo (v14–v18)** | Full-stack module architecture, v14→v18 database & code migrations, non-invasive ORM inheritance, QWeb PDF reporting engines, and template-driven RBAC/menu governance (`eduvas_access_template`). |
+| **Enterprise ERP & Odoo (v12–v20)** | Full-stack module architecture, v12→v20 database & code migrations, non-invasive ORM inheritance, QWeb PDF reporting engines, and template-driven RBAC/menu governance (`eduvas_access_template`). |
 | **Backend APIs & Microservices** | Production **FastAPI** services with **SQLAlchemy**, **Alembic** multi-layer schema migrations, **Pydantic v2**, Dockerized deployments, Odoo JSON-RPC hubs, and Mobile REST APIs (`ems_api`). |
 | **Frontend & Design Systems** | Reactive **OWL 2** components (interactive dashboards, weekly timetable grids, communication hubs), Light/Dark SCSS token design systems (`eduvas_backend_theme`), and modern Student Portals. |
 | **Accounting & Financial Integrity** | Receivable account standardization, bulk invoice–payment reconciliation recovery, automated fee invoicing, and Trial Balance verification across high-volume student ledgers. |
@@ -52,7 +52,7 @@ I am a **Software Engineer** with **5+ years of hands-on experience** building, 
 <div align="center">
 
 ![Python](https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white)
-![Odoo](https://img.shields.io/badge/Odoo%2018-714B67?style=for-the-badge&logo=odoo&logoColor=white)
+![Odoo](https://img.shields.io/badge/Odoo%20v12--v20-714B67?style=for-the-badge&logo=odoo&logoColor=white)
 ![FastAPI](https://img.shields.io/badge/FastAPI-009688?style=for-the-badge&logo=fastapi&logoColor=white)
 ![PostgreSQL](https://img.shields.io/badge/PostgreSQL-316192?style=for-the-badge&logo=postgresql&logoColor=white)
 ![SQLAlchemy](https://img.shields.io/badge/SQLAlchemy-D71F00?style=for-the-badge&logo=sqlalchemy&logoColor=white)
