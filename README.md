@@ -3,13 +3,13 @@
 <!-- Animated Header -->
 <img src="https://readme-typing-svg.demolab.com?font=Plus+Jakarta+Sans&weight=700&size=28&duration=3200&pause=1000&color=6366F1&center=true&vCenter=true&width=720&lines=Hi%2C+I'm+Deen+Islam+Robin+%F0%9F%91%8B;Software+Engineer+%E2%80%A2+Odoo+ERP+Architect+(v14%E2%80%93v18);FastAPI+%E2%80%A2+OWL+2+%E2%80%A2+Multi-Tenant+SaaS+Systems" alt="Deen Islam Robin" />
 
-**Software Engineer (4.7+ Years) at Daffodil Software Ltd. (DSL)**  
+**Software Engineer (5+ Years) at Daffodil Software Ltd. (DSL)**  
 *Architecting Enterprise ERP Platforms, High-Performance Python APIs & Reactive Web Experiences*
 
 [![Profile Views](https://komarev.com/ghpvc/?username=DEENROBIN&color=6366F1&style=flat-square&label=PROFILE+VIEWS)](https://github.com/DEENROBIN)
 [![Location](https://img.shields.io/badge/Dhaka-Bangladesh-0EA5E9?style=flat-square&logo=googlemaps&logoColor=white)](https://github.com/DEENROBIN)
 [![Education](https://img.shields.io/badge/B.Sc.%20in%20CIS-Daffodil%20International%20University-10B981?style=flat-square)](https://github.com/DEENROBIN)
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-Deen%20Islam%20Robin-0A66C2?style=flat-square&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/deen-islam-robin-02aa83206/)
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-Deen%20Islam%20Robin-0A66C2?style=flat-square&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/deen-islam-robin/)
 [![Email](https://img.shields.io/badge/Email-robindeenislam%40gmail.com-EA4335?style=flat-square&logo=gmail&logoColor=white)](mailto:robindeenislam@gmail.com)
 
 </div>
@@ -18,7 +18,7 @@
 
 ### 👨‍💻 About Me
 
-I am a **Software Engineer** with **4.7+ years of hands-on experience** building, scaling, and modernizing mission-critical **Enterprise Resource Planning (ERP)** and **Education Management (Eduvas / EMS)** platforms across **14+ production SaaS deployments**.
+I am a **Software Engineer** with **5+ years of hands-on experience** building, scaling, and modernizing mission-critical **Enterprise Resource Planning (ERP)** and **Education Management (Eduvas / EMS)** platforms across **14+ production SaaS deployments**.
 
 - 🎓 **B.Sc. in Computing and Information Systems (CIS)** — *Daffodil International University (DIU)*
 - 💼 **Software Engineer** — *Daffodil Software Ltd. (DSL)*, Software Development
@@ -77,6 +77,6 @@ I am a **Software Engineer** with **4.7+ years of hands-on experience** building
 
 ### 🤝 Connect & Contact
 
-- 💼 **LinkedIn:** [Deen Islam Robin](https://www.linkedin.com/in/deen-islam-robin-02aa83206/)
+- 💼 **LinkedIn:** [Deen Islam Robin](https://www.linkedin.com/in/deen-islam-robin/)
 - 📧 **Personal Email:** [robindeenislam@gmail.com](mailto:robindeenislam@gmail.com)
 - 🎓 **Academic Email:** [deen16-367@diu.edu.bd](mailto:deen16-367@diu.edu.bd)
